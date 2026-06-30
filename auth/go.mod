@@ -20,7 +20,7 @@ require (
 	go.opentelemetry.io/otel/trace v1.17.0
 	golang.org/x/oauth2 v0.11.0
 	golang.org/x/text v0.12.0
-	gopkg.in/square/go-jose.v2 v2.6.0
+	gopkg.in/square/go-jose.v2 v2.6.0 // important
 )
 
 require (
